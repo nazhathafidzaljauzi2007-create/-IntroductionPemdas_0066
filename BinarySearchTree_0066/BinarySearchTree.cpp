@@ -1,6 +1,6 @@
 #include <iostream>
 #include <string>
-using namespace std;
+using namespace std;   
 
 class Node 
 {
@@ -15,7 +15,7 @@ public:
         info = i;
         leftchild = l;
         rightchild = r;
-    }
+    }  
 
 };
 
